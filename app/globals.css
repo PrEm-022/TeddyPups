@@ -1,26 +1,22 @@
-@import "tailwindcss";
+@import "./teddypups.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Antialiasing and baseline smoothness */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-milk, #fffdf8);
+  color: var(--color-cocoa, #2a170e);
+  font-family: var(--font-figtree, Figtree, system-ui, sans-serif);
+}
+
+.font-plush {
+  font-family: var(--font-fraunces, Fraunces, Georgia, serif);
+}
+
+.font-scrawl {
+  font-family: var(--font-shantell, "Shantell Sans", cursive);
 }
