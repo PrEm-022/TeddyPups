@@ -41,7 +41,6 @@ export default function Header() {
               alt="TeddyPups Logo"
               width={56}
               height={56}
-              priority
               className="tp-header__logo"
               src="/brand/logo.png"
             />

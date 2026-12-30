@@ -2,7 +2,10 @@ import { Fraunces, Shantell_Sans, Figtree } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import CurtainIntro from "@/components/CurtainIntro";
+import RouteCurtain from "@/components/RouteCurtain";
+import PawTrailCanvas from "@/components/PawTrailCanvas";
+import ScrollReveal from "@/components/ScrollReveal";
+import LenisProvider from "@/components/LenisProvider";
 import { siteConfig } from "@/data/site-config";
 
 const fraunces = Fraunces({
@@ -69,13 +72,18 @@ export default function RootLayout({ children }) {
       className={`${fraunces.variable} ${shantellSans.variable} ${figtree.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans bg-milk text-cocoa">
-        <CurtainIntro />
-        <Header />
-        <main id="main" tabIndex="-1" className="relative pt-[var(--header-h)] outline-none flex-1">
-          {children}
-        </main>
-        <Footer />
+        <LenisProvider>
+          <RouteCurtain />
+          <PawTrailCanvas />
+          <ScrollReveal />
+          <Header />
+          <main id="main" tabIndex="-1" className="relative pt-[var(--header-h)] outline-none flex-1">
+            {children}
+          </main>
+          <Footer />
+        </LenisProvider>
       </body>
     </html>
   );
 }
+

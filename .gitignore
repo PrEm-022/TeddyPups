@@ -42,3 +42,4 @@ next-env.d.ts
 
 # reference scrapers & raw crawled data
 reference-data/
+scratch/

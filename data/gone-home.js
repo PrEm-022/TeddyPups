@@ -339,4 +339,63 @@ export const goneHomePuppies = [
   }
 ];
 
+export const featuredGoneHomePups = [
+  {
+    id: 'cf49862d-1441-4aed-89e7-8fc389e06cca',
+    name: 'Ace',
+    displayName: 'Ace',
+    slug: 'pomeranian-ace-boy',
+    breed: 'Pomeranian',
+    genderLabel: 'Boy',
+    age: '3 months',
+    status: 'rehomed',
+    imageUrl: '/media/mihUKGFCatU3/0461cca56e/27b888_bac41adfadc44dce846a1c3fd0cdb0de-mv2.avif',
+  },
+  {
+    id: 'a5c77029-5f65-4ab4-b31c-01cb138e76fa',
+    name: 'Leo',
+    displayName: 'Leo',
+    slug: 'poodle-leo-male',
+    breed: 'Poodle',
+    genderLabel: 'Boy',
+    age: '3 months',
+    status: 'rehomed',
+    imageUrl: '/media/QgFG5s09n-ss/81af626d2d/27b888_5f9a7189bb21477d832047aae2040921-mv2.avif',
+  },
+  {
+    id: 'fa8aae8d-7829-48a0-bb60-dcfe863afcc2',
+    name: 'Mia',
+    displayName: 'Mia',
+    slug: 'maltipoo-mia-girl',
+    breed: 'Maltipoo',
+    genderLabel: 'Girl',
+    age: '3 months',
+    status: 'rehomed',
+    imageUrl: '/media/4vu6_PGfL64H/537c367d85/27b888_747a4667fec640c69aad9bc045d61ac6-mv2.avif',
+  },
+  {
+    id: '709e3caa-a772-421e-90a5-15af282e9526',
+    name: 'Sadie',
+    displayName: 'Sadie',
+    slug: 'maltipoo-sadie-girl',
+    breed: 'Maltipoo',
+    genderLabel: 'Girl',
+    age: '3 months',
+    status: 'rehomed',
+    imageUrl: '/media/159oT4F46uhk/b66c2be87f/27b888_ea6e7e0fcd43447d854657b6de98d4cb-mv2.avif',
+  },
+  {
+    id: '8bca8b3b-4488-4a44-b35c-9b78875af35e',
+    name: 'Pomeranian',
+    displayName: 'Pomeranian',
+    slug: 'blue-marle-pomeranian',
+    breed: 'Pomeranian',
+    genderLabel: 'Boy',
+    age: '3 months',
+    status: 'rehomed',
+    imageUrl: '/media/bMSEHnYcBTFF/970fdc1ee6/27b888_5e612a215bf343328c08d99e0e9c5a37-mv2.avif',
+  },
+];
+
 export default goneHomePuppies;
+
